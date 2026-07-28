@@ -1,0 +1,16 @@
+[project]
+name = "orbit-helper-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.140.0",
+    "pandas>=2.2.3",
+    "pyadomd>=0.1.1",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
+    "pyodbc>=5.2.0",
+    "sqlalchemy>=2.0.36",
+    "tqdm>=4.67.1",
+]
